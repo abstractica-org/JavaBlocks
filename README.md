@@ -52,3 +52,7 @@ More in `src/main/java/org/abstractica/javablocks/examples/`.
 - [Design log](design/decision-log.md)
 - [Knowledge tree](knowledge/) — including the thread model
 - [Open decisions](decisions/)
+
+## Licence
+
+Apache License 2.0 — see LICENSE. Copyright 2022-2026 Tog Grundtvig.

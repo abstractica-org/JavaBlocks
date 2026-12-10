@@ -11,6 +11,14 @@
     <name>javablocks</name>
     <description>A block programming approach for multithreaded pipelines — push/pull/thread/buffer/map blocks wired into dataflow pipelines.</description>
 
+    <licenses>
+        <license>
+            <name>Apache-2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
     <properties>
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
